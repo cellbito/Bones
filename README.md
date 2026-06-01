@@ -1,2 +1,4 @@
-# Bones
-wip
+# About me!
+
+
+    Cell or Juniper
